@@ -1,7 +1,7 @@
 # Settings and code for my LCD screen - hardware configuration
 
 from machine import Pin, SPI
-from ili9341 import Display
+from ESP32.drivers.ili9341 import Display
 
 # Waveshare 2.4" ILI9341 LCD
 # DIN  -> GPIO 5

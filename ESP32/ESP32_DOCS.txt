@@ -9,3 +9,4 @@ I won't be provoding links for jumper wires because you can get them at your loc
 For both of these screens:
 - OLED: drivers -> sh1106.py (https://raw.githubusercontent.com/robert-hh/SH1106/refs/heads/master/sh1106.py) I think it was this one
 - LCD: drivers -> ili9341.py (https://github.com/rdagger/micropython-ili9341/blob/master/ili9341.py)
+

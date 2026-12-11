@@ -4,11 +4,12 @@ import pygame
 
 # we make the pygame thing work
 pygame.init()
-# screen resolution
 
+WHITE = (255, 255, 255)
+
+# Screen resolution
 WIDTH = 800
 HEIGHT = 600
-
 screen = pygame.display.set_mode((WIDTH, HEIGHT))
 screen_clock = pygame.time.Clock() #clock is used for fps apparently
 
@@ -33,7 +34,6 @@ wait_start = 0
 # 2 - Player vs Bot 
 # 3 - Bot vs Bot
 gamemode = 0
-
 
 # Paddle 1
 #x, y, width, height
@@ -70,27 +70,27 @@ def reset_ball():
     return return_ball_vel()
 
 def draw_menu():
-    title = menu_font.render("PONG", True, (255, 255, 255))
+    title = menu_font.render("PONG", True, WHITE)
     screen.blit(title, (350, 100))
 
-    pvp = font.render("1 - Player vs Player", True, (255, 255, 255))
+    pvp = font.render("1 - Player vs Player", True, WHITE)
     screen.blit(pvp, (300, 200))
 
-    pvai = font.render("2 - Player vs Bot", True, (255, 255, 255))
+    pvai = font.render("2 - Player vs Bot", True, WHITE)
     screen.blit(pvai, (300, 250))
 
-    aivai = font.render("3 - Bot vs Bot", True, (255, 255, 255))
+    aivai = font.render("3 - Bot vs Bot", True, WHITE)
     screen.blit(aivai, (300, 300))
 
 def draw_game():
-    pygame.draw.rect(screen, (255, 255, 255), paddle)
-    pygame.draw.rect(screen, (255, 255, 255), paddle2)
-    pygame.draw.rect(screen, (255, 255, 255), ball)
+    pygame.draw.rect(screen, WHITE, paddle)
+    pygame.draw.rect(screen, WHITE, paddle2)
+    pygame.draw.rect(screen, WHITE, ball)
 
-    p1 = font.render(f"P1: {p1points}", True, (255, 255, 255))
+    p1 = font.render(f"P1: {p1points}", True, WHITE)
     screen.blit(p1, (5, 10))
 
-    p2 = font.render(f"P2: {p2points}", True, (255, 255, 255))
+    p2 = font.render(f"P2: {p2points}", True, WHITE)
     screen.blit(p2, (700, 10))
 
 def handle_scoring():
